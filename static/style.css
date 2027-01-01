@@ -35,3 +35,81 @@ h2 {
 a:hover {
     text-decoration: underline;
 }
+.edu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+.edu-grid .card {
+    margin: 0;
+    max-width: none;
+    transition: 0.3s;
+}
+
+.edu-grid .card:hover {
+    transform: translateY(-8px);
+}
+
+@media (max-width: 768px) {
+    .edu-grid {
+        grid-template-columns: 1fr;
+    }
+}.edu-grid .card {
+    text-align: left;
+    border-top: 4px solid #00d4ff;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+.edu-grid .card h3 {
+    margin-top: 0;
+    color: #ffffff;
+}
+
+.edu-grid .card p {
+    color: #c9d6e3;
+    line-height: 1.6;
+}body {
+    margin: 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 40px;
+    background-color: rgba(10, 25, 47, 0.95);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.logo span {
+    color: #00d4ff;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #00d4ff;
+}
+html{
+    scroll-padding: 90px;
+}
+body{
+    padding-top: 90px;
+}
